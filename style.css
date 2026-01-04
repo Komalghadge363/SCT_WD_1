@@ -1,0 +1,145 @@
+/* BASIC */
+body {
+  margin: 0;
+  font-family: Arial;
+  padding-top: 56px;
+  transition: 0.3s;
+}
+
+/* NAVBAR */
+.topnav {
+  background: #333;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.topnav a {
+  float: left;
+  color: #06e3e7;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover,
+.dropdown:hover .dropbtn {
+  background: #13cbdc;
+  color: #000;
+}
+
+.topnav a.active {
+  background: #04AA6D;
+  color: rgb(19, 226, 237);
+}
+
+/* DROPDOWN */
+.dropdown {
+  float: left;
+  position: relative;
+}
+
+.dropbtn {
+  padding: 14px 16px;
+  background: none;
+  border: none;
+  font-size: 17px;
+  color: #09bed5;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: rgb(11, 229, 226);
+  min-width: 160px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.dropdown-content a {
+  padding: 12px 16px;
+  display: block;
+  color: black;
+}
+
+.dropdown-content a:hover {
+  background: #09d3ea;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* MOBILE MENU */
+.topnav .icon {
+  display: none;
+}
+
+@media(max-width:600px) {
+  .topnav a:not(:first-child),
+  .dropdown { display: none; }
+
+  .topnav a.icon { 
+    float: right; 
+    display: block; 
+  }
+
+  .topnav.responsive a,
+  .topnav.responsive .dropdown {
+    display: block;
+    float: none;
+    text-align: left;
+  }
+
+  .topnav.responsive .dropdown-content {
+    position: relative;
+  }
+}
+
+/* DARK MODE */
+.dark-mode { background: #121212; color: #fff; }
+.dark-mode .topnav { background: #222; }
+.dark-mode .dropdown-content { background: #333; }
+.dark-mode .dropdown-content a { color: #fff; }
+.dark-mode .dropdown-content a:hover { background: #444; }
+
+/* DARK MODE BUTTON */
+.dark-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 30px;
+  background: #04AA6D;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.herosection{
+  display:  flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 90vw;
+  margin: auto;
+}
+
+.heig{
+  height: 180px;
+  text-align: center;
+  width: 180px;
+  border: 3px solid black;
+}
+
+/* LAZY SCROLL ANIMATION */
+.heig {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.heig.show {
+  opacity: 1;
+  transform: translateY(0);
+}

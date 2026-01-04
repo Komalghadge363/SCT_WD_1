@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Interactive Navbar</title>
+</head>
+<body>
+
+<!-- DARK MODE BUTTON -->
+<button class="dark-toggle" onclick="toggleDarkMode()">
+    <i class="fa fa-moon-o"></i>
+</button>
+
+<!-- NAVBAR -->
+<div class="topnav" id="myTopnav">
+  <a href="#home" class="active">Home</a>
+
+  <!-- DROPDOWN -->
+<!-- Dropdown container -->
+<div class="dropdown">
+  <button class="dropbtn">Services 
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-content">
+    <a href="#">Web Design</a>
+    <a href="#">Web Development</a>
+    <a href="#">App Development</a>
+  </div>
+</div>
+
+  <a href="#contact">Contact</a>
+  <a href="#about">About</a>
+
+  <!-- ICON FOR MOBILE -->
+  <a href="javascript:void(0);" class="icon" onclick="toggleMenu()">
+    <i class="fa fa-bars"></i>
+  </a>
+</div>
+
+
+<div class="content">
+  <h2>Enhanced Responsive Navbar</h2>
+  <p>Resize the window and scroll to see animations, sticky behavior & dark mode.</p>
+</div>
+
+<div class="herosection">
+  <div class="heig">this is div</div>
+  <div class="heig">this is div</div>
+  <div class="heig">this is div</div>
+</div>
+
+<!-- JS FILE -->
+<script src="script.js"></script>
+
+</body>
+</html>
