@@ -1,58 +1,141 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="style.css">
-    <title>Interactive Navbar</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Navigation Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="interactive-nav.css">
 </head>
 <body>
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
 
-<!-- DARK MODE BUTTON -->
-<button class="dark-toggle" onclick="toggleDarkMode()">
-    <i class="fa fa-moon-o"></i>
-</button>
+    <!-- Navigation Menu -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo">
+            <i class="fas fa-code"></i> Interactive NavMenu
+        </a>
 
-<!-- NAVBAR -->
-<div class="topnav" id="myTopnav">
-  <a href="#home" class="active">Home</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            
+            <!-- Dropdown Menu -->
+            <li class="dropdown">
+                <a href="#services" class="dropbtn">Services <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#web">Web Development</a>
+                    <a href="#mobile">Mobile Apps</a>
+                    <a href="#design">UI/UX Design</a>
+                    <a href="#seo">SEO Optimization</a>
+                </div>
+            </li>
+            
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            
+            <!-- Search Bar -->
+            <li class="search-container">
+                <div class="search-box">
+                    <input type="text" placeholder="Search..." id="searchInput">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+            </li>
+            
+            <!-- Dark Mode Toggle -->
+            <li>
+                <div class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+            </li>
+        </ul>
 
-  <!-- DROPDOWN -->
-<!-- Dropdown container -->
-<div class="dropdown">
-  <button class="dropbtn">Services 
-    <i class="fa fa-caret-down"></i>
-  </button>
-  <div class="dropdown-content">
-    <a href="#">Web Design</a>
-    <a href="#">Web Development</a>
-    <a href="#">App Development</a>
-  </div>
-</div>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
 
-  <a href="#contact">Contact</a>
-  <a href="#about">About</a>
+    <!-- Page Content -->
+    <div class="content">
+        <section id="home" class="section">
+            <h2>Home Section</h2>
+            <p>This enhanced navigation menu includes new features like dropdown, search bar, and dark mode toggle!</p>
+            <p>Try scrolling to see the color change effect. Hover over menu items and the dropdown to see interactive effects.</p>
+            <p>The menu is now split into three separate files for better organization.</p>
+            <div class="demo-box gradient-1">
+                <p>Scroll down to see the navbar change color</p>
+            </div>
+        </section>
 
-  <!-- ICON FOR MOBILE -->
-  <a href="javascript:void(0);" class="icon" onclick="toggleMenu()">
-    <i class="fa fa-bars"></i>
-  </a>
-</div>
+        <section id="about" class="section">
+            <h2>About Us</h2>
+            <p>We are a creative team dedicated to building beautiful, interactive web experiences. Our navigation menu is just one example of the attention to detail we put into our projects.</p>
+            <p>Scroll further to see how the menu adapts as you move through the page. The active menu item will change as you scroll through different sections.</p>
+            <div class="demo-box gradient-2">
+                <p>More content to enable scrolling</p>
+            </div>
+        </section>
 
+        <section id="services" class="section">
+            <h2>Our Services</h2>
+            <p>We offer a wide range of web development services including interactive UI components, responsive design, and user experience optimization.</p>
+            <p>Try hovering over the "Services" menu item to see the dropdown with additional options.</p>
+            <div class="demo-box gradient-3">
+                <p>Check out the dropdown menu in the navigation!</p>
+            </div>
+        </section>
 
-<div class="content">
-  <h2>Enhanced Responsive Navbar</h2>
-  <p>Resize the window and scroll to see animations, sticky behavior & dark mode.</p>
-</div>
+        <section id="portfolio" class="section">
+            <h2>Portfolio</h2>
+            <p>Check out our latest projects and see how we implement interactive elements like this navigation menu in real-world applications.</p>
+            <p>Try using the search bar in the navigation menu (it's functional!).</p>
+            <div class="demo-box gradient-4">
+                <p>Try the search feature in the navigation</p>
+            </div>
+        </section>
 
-<div class="herosection">
-  <div class="heig">this is div</div>
-  <div class="heig">this is div</div>
-  <div class="heig">this is div</div>
-</div>
+        <section id="contact" class="section">
+            <h2>Contact Us</h2>
+            <p>Get in touch with us to discuss your next project. We'd love to create interactive components like this navigation menu for your website.</p>
+            <p>Click the moon icon in the navigation to toggle dark mode!</p>
+            <div class="demo-box gradient-5">
+                <p>Toggle dark mode using the moon icon</p>
+            </div>
+        </section>
+        
+        <!-- Additional sections for dropdown links -->
+        <section id="web" class="section">
+            <h2>Web Development</h2>
+            <p>We build responsive, modern websites with the latest technologies. Our web development services include frontend and backend development.</p>
+            <a href="#services" class="back-link">← Back to Services</a>
+        </section>
+        
+        <section id="mobile" class="section">
+            <h2>Mobile Apps</h2>
+            <p>We create native and cross-platform mobile applications for iOS and Android. Our apps are user-friendly and performance-optimized.</p>
+            <a href="#services" class="back-link">← Back to Services</a>
+        </section>
+        
+        <section id="design" class="section">
+            <h2>UI/UX Design</h2>
+            <p>We design intuitive user interfaces and experiences that engage users and drive conversions. Our designs are both beautiful and functional.</p>
+            <a href="#services" class="back-link">← Back to Services</a>
+        </section>
+        
+        <section id="seo" class="section">
+            <h2>SEO Optimization</h2>
+            <p>We optimize websites for search engines to improve visibility and drive organic traffic. Our SEO strategies are data-driven and effective.</p>
+            <a href="#services" class="back-link">← Back to Services</a>
+        </section>
+    </div>
 
-<!-- JS FILE -->
-<script src="script.js"></script>
+    <footer>
+        <p>Interactive Navigation Menu &copy; 2023 | Now with dropdown, search, and dark mode</p>
+    </footer>
 
+    <script src="interactive-nav.js"></script>
 </body>
 </html>
